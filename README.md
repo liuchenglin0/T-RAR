@@ -1,5 +1,7 @@
 # T-RAR
 
+**简体中文** · [English](README.en.md)
+
 JackyLau 出品的 Windows 桌面压缩工具，界面参考 360 压缩的操作布局，
 默认使用 RAR5 原生压缩，兼容 ZIP / 7Z / TAR / GZ / BZ2 / XZ 等常用格式。
 
