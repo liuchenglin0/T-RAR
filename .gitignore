@@ -1,0 +1,26 @@
+# ---- 构建 / 测试产物（本地生成，不入库）----
+/build/
+*.pdb
+
+# ---- 安装程序负载（build.ps1 生成）----
+/src/Setup/payload.zip
+
+# ---- Rust 原生库（librar5）----
+/src/Native/librar5/target/
+/src/Native/librar5/target-win7/
+
+# ---- 发布产物：用 GitHub Releases 分发，不放进 Git ----
+/dist/*
+!/dist/SHA256SUMS.txt
+
+# ---- .NET / Visual Studio ----
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# ---- 系统文件 ----
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,13 @@
+New7z 压缩文件图标说明
+
+本软件 .rar / .zip / .7z / .tar / .gz / .bz2 / .xz / .iso 的压缩文件图标
+来自开源项目 New7z：
+
+  https://github.com/outsideoftime/new-7z
+  Copyright (c) 2026 王国梁
+  MIT License
+
+图标文件位于 assets\icons\new7z\*.png，并据此生成安装/关联使用的
+archive-*.ico。New7z 的 MIT 许可证全文见 LICENSES\New7z-MIT.txt。
+
+New7z 是独立的开源项目，与本软件无隶属关系；本软件仅复用其图标资源。

@@ -1,0 +1,18 @@
+T-RAR
+Copyright © 2026 JackyLau 版权所有
+
+本软件由 JackyLau 开发与维护。未经版权所有者书面许可，不得对外分发、
+销售、出租或以任何形式用于商业目的。
+
+本软件包含或调用以下第三方组件：
+· 7-Zip（7z.exe / 7z.dll），GNU LGPL，Copyright © Igor Pavlov
+· rars 0.13.2（RAR5 编码器，Apache-2.0），Copyright © the rars authors
+  https://github.com/bitplane/rars
+· New7z 压缩文件图标（MIT），Copyright © 2026 王国梁
+  https://github.com/outsideoftime/new-7z
+
+“RAR”和“WinRAR”是 RARLAB 的商标。本软件与 RARLAB 无隶属关系，
+未使用 RARLAB 的 rar.exe / WinRAR 二进制或源代码。
+
+RARLAB 曾表示逆向实现 RAR 压缩格式可能违反其许可协议。使用本软件
+分发 RAR 压缩功能前，请自行确认 RARLAB 的授权要求。

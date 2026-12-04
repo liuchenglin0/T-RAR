@@ -1,0 +1,23 @@
+T-RAR 原生 RAR5 引擎说明
+
+T-RAR 通过自带的 librar5.dll 提供 RAR5 写入与压缩能力，不依赖 WinRAR，
+也不调用 rar.exe。
+
+实现：
+  · librar5.dll 导出 CreateArchive()，由 T-RAR 通过 P/Invoke 调用
+  · 使用 rars 0.13.2（Apache-2.0）作为 RAR5 编码器
+  · 写入标准 RAR5 文件头、文件数据、CRC32 与结束头
+  · 支持压缩级别 0-5、密码、加密文件名、分卷、恢复记录、固实压缩、注释
+  · 支持 UTF-8 中文路径与空文件夹
+
+第三方：
+  · rars 0.13.2，Apache License 2.0
+    https://github.com/bitplane/rars
+  · 许可证全文见 LICENSES\rars-Apache-2.0.txt
+
+重要声明：
+  RAR 是 RARLAB 的商标与专有格式。RARLAB 曾公开表示，逆向实现 RAR
+  压缩格式可能违反其许可协议。rars 是独立的 Apache-2.0 开源实现，
+  但使用它分发 RAR 压缩功能前，请自行确认 RARLAB 的授权要求。
+
+T-RAR 不包含、不调用 RARLAB 的 rar.exe / WinRAR 二进制或源代码。
